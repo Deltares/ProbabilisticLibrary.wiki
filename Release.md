@@ -1,6 +1,11 @@
 To create a release, the steps below need to be executed.
 
-1. Increase the version in XXX.
+1. Increase the version number in:
+* `version_number.ini` in sources/
+* `setup.py` in sources/Deltares.Probabilistic.PWrapper/
+* `.bat` files in sources/Deltares.Probabilistic.PWrapper/
+
+
 This is done in a branch, which is merged with a squash commit.
 
 2. Tag the version in GitHub.
