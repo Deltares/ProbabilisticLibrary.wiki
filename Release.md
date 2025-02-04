@@ -7,7 +7,7 @@ To create a release, the steps below need to be executed.
    * `readme.md`
    * `scientific_background.tex` in `doc/`
 
-This is done in a branch, which is merged with a squash commit.
+   This is done in a branch, which is merged with a squash commit.
 
 2. Tag the version in GitHub.
    ```bash
