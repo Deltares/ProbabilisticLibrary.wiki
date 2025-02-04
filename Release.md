@@ -1,7 +1,7 @@
 To create a release, the steps below need to be executed.
 
 1. Increase the version number in:
-* `version_number.ini` in `sources/`
+   * `version_number.ini` in `sources/`
 * `setup.py` in `sources/Deltares.Probabilistic.PWrapper/`
 * `.bat` files in `sources/Deltares.Probabilistic.PWrapper/`
 * `readme.md`
