@@ -19,7 +19,7 @@ Increase the version number in:
  * `readme.md`
  * `scientific_background.tex` in `doc/`
 
-2.	Update the version numbers in *.vcs files to the version that is to be released.
+2.	Update the version numbers in `*.vcs` files to the version that is to be released.
 3.	Commit the changes.
 ```
 git commit -m “Update version to <version>”
