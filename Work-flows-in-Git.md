@@ -3,7 +3,7 @@
 | | | |
 | --- | --- | --- |
 | 1 | Jira | Transition the issue to column `In progress`. |
-| 2 | Git | Create a local branch named `feature/<issue-key>_<short-description>.`. |
+| 2 | Git | Create a local branch named `feature/<issue-key>_<short-description>`. |
 | 3 | Git | Switch to the local branch and make the necessary changes.<br>* Make commits small and cohesive and use a descriptive commit message.<br>* Push your commits to the remote branch once you’ve reached a working and tested version of the code. This version is not necessarily the final version required to implement the issue: that might require several iterations. |
 | 4 | GitHub | When all necessary changes have been pushed to the remote branch, create a pull-request for the branch. |
 | 5 | Jira | Transition the issue to column `In review`. |
