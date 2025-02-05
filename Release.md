@@ -5,7 +5,7 @@ git checkout -b release/<version>
 ```
 
 Increase the version number in:
- * version_number.ini` in `sources/`
+ * `version_number.ini` in `sources/`
  * `setup.py` and `.bat` files in `sources/Deltares.Probabilistic.PWrapper/`
  * `readme.md`
  * `scientific_background.tex` in `doc/`
