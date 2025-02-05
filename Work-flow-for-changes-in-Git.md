@@ -8,6 +8,6 @@
 | 6 | GitHub | Reviewer assigns self to the pull-request. |
 | 7 | Jira | Reviewer assigns self as reviewer to the issue. |
 | 8 | GitHub | Reviewer adds comments to code at relevant lines. |
-| 9 | GitHub | Reviewer closes the review with a `request for changes` or with an `approval`.<br>* If more changes are requested, go to step 3.<br>* If the changes are approved, go to *step 10*. |
+| 9 | GitHub | Reviewer closes the review with a `request for changes` or with an `approval`.<br> * If more changes are requested, go to step 3.<br> * If the changes are approved, go to *step 10*. |
 | 10 | GitHub | Merge the branch into the master and delete the branch. |
 | 11 | Jira | Issue goes to column `In test`. |
