@@ -15,4 +15,4 @@
 | 11 | Jira | Issue goes to column `In test`. |
 
 
-## Changes in other software
+## Merging changes into other software
