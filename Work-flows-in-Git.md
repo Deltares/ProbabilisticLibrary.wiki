@@ -15,4 +15,4 @@
 | 11 | Jira | Issue goes to column `In test`. |
 
 
-## Changes in Probabilistic Library and other software
+## Changes in other software
