@@ -10,7 +10,3 @@ As part of the Visual Studio installation, the following components are necessar
 ## ReSharper
 
 It’s advised to use ReSharper with Visual Studio. At Deltares, ReSharper can be obtained through a JetBrains account provided by ICT.
-
-## LaTeX
-
-The scientific documentation is written in LateX. We use Deltares templates.
