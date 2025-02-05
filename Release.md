@@ -5,10 +5,10 @@ git checkout -b release/<version>
 ```
 
        Increase the version number in:
-         * `version_number.ini` in `sources/`
-         * `setup.py` and `.bat` files in `sources/Deltares.Probabilistic.PWrapper/`
-         * `readme.md`
-         * `scientific_background.tex` in `doc/`
+        * `version_number.ini` in `sources/`
+        * `setup.py` and `.bat` files in `sources/Deltares.Probabilistic.PWrapper/`
+        * `readme.md`
+        * `scientific_background.tex` in `doc/`
 
 2.	Update the version numbers in *.vcs files to the version that is to be released.
 3.	Commit the changes.
