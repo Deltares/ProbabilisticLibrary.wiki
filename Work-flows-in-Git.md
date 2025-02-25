@@ -15,4 +15,25 @@
 | 11 | Jira | Issue goes to column `In test`. |
 
 
-## Merging changes into other software
+## Merging changes into other software (e.g. PTK or Hydra-Ring)
+
+| | | |
+| --- | --- | --- |
+| 1 | Jira | Transition the issue to column `In progress`. |
+| 2 | Git | Create two local branches named `feature/<issue-key>_<short-description>` for both Probabilistic Library and the other software. |
+| 3 | Git | Make your changes on the two branches |
+| 4 | Git | Commit the changes in Probabilistic Library |
+| 5 | Git | Commit the changes in the other software including the changed submodule link to Probabilistic Library |
+| 6 | GitHub | Create a pull request for the changes in Probabilistic Library |
+| 7 | GitHub | Create a draft pull request for the other software (as it points to a branch in Probabilistic Library) |
+| 8 | Jira | Transition the issue to column `In review`. |
+| 9 | GitHub | Reviewer adds comments to both pull request. |
+| 10 | Git | Update the changes with suggestions from the reviewer. |
+| 11 | GitHub | Reviewer checks the changes ; if they are fine, the pull request for Probabilistic Library is approved, otherwise go to *step 10* |
+| 12 | GitHub | Merge the branch of Probabilistic Library into the master and delete the branch. |
+| 13 | Git | Update the link in the other software to the master of Probabilistic Library. |
+| 14 | GitHub | Change the draft pull request in an normal pull request. |
+| 15 | TeamCity | Developer checks the status of the test benches of the other software. If something is wrong it may be necessarily to go back to *step 10*  |
+| 16 | GitHub | Reviewer approves the pull request for the other sofware |
+| 17 | GitHub | Merge the branch of the other software into the master and delete the branch. |
+| 18 | Jira | Issue goes to column `In test`. |
