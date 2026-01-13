@@ -38,5 +38,5 @@ Before starting VS Code make sure the probabilistic library wheel, `numpy`, `mat
 
 ## Fortran
 
-A part of the test code is still in Fortran. If you want to run these tests, you need either the Intel IFX compiler or the gfortran compiler from GCC. When using Intel IFX you need cmake version 3.29 or newer.
+A part of the interface code is in Fortran. If you want to build this interface, you need either the Intel IFX compiler or the gfortran compiler from GCC. When using Intel IFX you need cmake version 3.29 or newer.
 Another option is to exclude these test with the cmake option `-DENABLE_Fortran=OFF`.
