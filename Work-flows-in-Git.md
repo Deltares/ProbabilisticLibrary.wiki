@@ -11,6 +11,6 @@
 | 7 | Issue board| Reviewer assigns self as reviewer to the issue. |
 | 8 | GitHub | Reviewer adds comments to code at relevant lines. |
 | 9 | GitHub | Reviewer closes the review with a `request for changes` or with an `approval`.<br> * If more changes are requested, go to step 3.<br> * If the changes are approved, go to *step 10*. |
-| 10 | Issue board| Issue goes to column `In test`. |
+| 10 | Issue board| Issue goes to column `In test`. <br> * If changes are requested, go to step 3.<br> * If the changes are approved, go to *step 10*.|
 | 11 | GitHub | Merge the branch into the master and delete the branch. |
 
