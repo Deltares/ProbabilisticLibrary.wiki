@@ -1,4 +1,6 @@
-Welcome to the Probabilistic Library Wiki.
+Welcome to the Probabilistic Library Wiki. 
+
+This section is primarily intended for Deltares developers.
 
 # Content
 
