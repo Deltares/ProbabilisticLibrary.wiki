@@ -20,6 +20,9 @@ Also the build on TeamCity is based on CMake.
 
 CMake is available via https://cmake.org/download/ .
 
+For code coverage a clang + Ninja build on windows is used. To get this build, set CC=clang-cl and CXX=clang-cl
+and run cmake with: cmake -G Ninja .. -D CODECOVCLANG=on 
+
 ## Google Test
 
 The C++ tests are running using the Google Test framework.
@@ -36,7 +39,3 @@ The python notebooks are using the `numpy` and `matplotlib` modules.
 The python notebooks can be run in VS Code.
 Before starting VS Code make sure the probabilistic library wheel, `numpy`, `matplotlib` and the jupyter package are installed.
 
-## Fortran
-
-A part of the interface code is in Fortran. If you want to build this interface, you need either the Intel IFX compiler or the gfortran compiler from GCC. When using Intel IFX you need cmake version 3.29 or newer.
-Another option is to exclude these test with the cmake option `-DENABLE_Fortran=OFF`.
