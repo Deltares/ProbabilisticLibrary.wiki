@@ -16,9 +16,13 @@ git checkout -b release/<version>
 
 Increase the version number in:
  * `version_number.ini` in `sources/`
- * `setup.py` and `.bat` files in `sources/Deltares.Probabilistic.PWrapper/`
+ * `setup.py` and `.bat` files in `sources/Deltares.Probabilistic.Python/`
+ * `__init__.py` file in `sources/Deltares.Probabilistic.Python/probabilistic_library/`
+ * `PKG-INFO` in `sources/Deltares.Probabilistic.Python/probabilistic\_library.egg-info/`
  * `readme.md`
  * `scientific_background.tex` in `doc/`
+ * `Deltares.Probabilistic.NetCS.nuspec` in `sources/Deltares.Probabilistic.NetCS/`
+ * check the notebooks (in `web/notebooks/`)
 
 2.	Commit the changes.
 ```
@@ -32,3 +36,5 @@ git commit -m “Update version to <version>”
 ```
 git log
 ```
+8. upload the release to pypi.
+See install_at_pypi.md for instructions to upload to pypi
