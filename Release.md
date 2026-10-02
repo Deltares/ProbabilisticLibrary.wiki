@@ -22,6 +22,7 @@ Increase the version number in:
  * `readme.md`
  * `scientific_background.tex` in `doc/`
  * `Deltares.Probabilistic.NetCS.nuspec` in `sources/Deltares.Probabilistic.NetCS/`
+ * `Product.targets` in `utils`
  * check the notebooks (in `web/notebooks/`)
 
 2.	Commit the changes.
